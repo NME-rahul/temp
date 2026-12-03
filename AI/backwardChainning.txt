@@ -1,0 +1,15 @@
+-> Backward chainning is a inference rule in AI. 
+-> it used in inference engine. 
+-> it is a form of reasoning, which starts with the goal(ending) and work backward to find known facts that supports goal.
+
+properties-
+* it is known as top-down approach.
+* backward-chainning is based on modus ponens inference rule
+		p, p->q / q
+		
+* The goal is broken into sub-goal or sub-goal are used to prove the facts.
+* it is also called goal-driven approach, as list goals is decided already and selected for inerence.
+* it is used game theory automated theorm proving rules, inference engine, proof assistants and various AI applicatins.
+* it uses depth-first search(DFS) stratergy to proof.
+
+eg. 

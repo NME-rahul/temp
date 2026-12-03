@@ -1,0 +1,2 @@
+# directed mutation
+The directed muatation follows the concept of induced mutation in biological systems. Directed mutation deterministically introduces new points in the population guided by the information acquired in the previous generations.

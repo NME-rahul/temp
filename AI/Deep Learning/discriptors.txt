@@ -1,0 +1,10 @@
+Descriptor:-
+-> discriptor tells the dscription of an object which is used to diffrenciate the object from other things.
+-> shape, boundary features and region(colors, intensity and textures) gives the dicription of a object.
+
+1. Boundry discriptor
+
+Signature-
+signature is the plot of the distance of different points from the centroid of this shape taken in various direction or in various orientaion.
+
+Fourier discriptor

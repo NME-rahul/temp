@@ -1,0 +1,23 @@
+A* alogorithm is a graph travsersal technique. it is informed search technique, prerequisits for this is that we have to additionaly know the starting and ending point and heruistic value. A* algorithm gives definate optimal path.
+
+A* algorithm, at each step it pick the node which node has the lowest value of f(n) = g(n) + h(n).
+where,
+g(n) = the actual movement cost to move from the starting point to a given cell n.
+h(n) = the estimate(not optimal every time) movement cost, to move from a given node to the nth node.
+
+we don't know the actual distance until we find the path, beacuse in path there can be unwanted obstacles like walls, water, book etc.
+
+function h(n) gives heruistic(assumption) value which is used to minimize the time complexity in non-polynomial time to polynomial time.
+we can find the path without h(n) using brute force method, we simply find the every possible path and it's cost but it is very time(non-polynomial) consuming so we use assumtption(assumption is made upon the greedy method).
+
+
+Simply as we find the path using greedy method in which we just check cost of the next moving node and move, here we consider one more parameter which is heruistic value that is a assumed value/cost from given node to the final node. Add the next moving node's cost with heruistic value,
+if it is less then others then move forward,
+if it is equal to others cost then cosider it along with other in next movement calculation.
+
+
+heruistic value can be find using different methods like
+1. straight line distance
+2. manhatten distance
+3. diagonal distance
+

@@ -1,0 +1,16 @@
+Supervised Learning-
+=====================
+supervised learning is an approch to creating artificial intellgence where a computer algorithm is trained on input data that has been labels for a particular output.
+Classification: categorical output
+regression: continious output
+
+Unsupervised Learning-
+=======================
+its a type of algorithm that learns patterns from untagged data.the machine is forced to build a compact internal repersentation of its world and then generate imaginative content from it.
+Clustering : cohensive grouping
+Association: frequent cooccurence
+
+Reinforcement Learning-
+=========================
+Learning control
+it concerned with how intellgent agents want to take actions in an environment in order to maxmize the reward.

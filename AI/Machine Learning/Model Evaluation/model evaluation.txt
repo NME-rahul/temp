@@ -1,0 +1,48 @@
+Model evaluation techniques are essential in machine learning to assess the performance and effectiveness of a trained model. These techniques help you understand how well your model is performing and whether it is making accurate predictions on new, unseen data. Here are some common model evaluation techniques:
+
+Train-Test Split:
+
+Holdout Validation: The dataset is divided into two parts: a training set and a testing set. The model is trained on the training set and evaluated on the testing set, which it has never seen during training. This is a basic but important technique to assess model performance.
+Cross-Validation:
+
+K-Fold Cross-Validation: The dataset is divided into K equally-sized folds. The model is trained and tested K times, using a different fold for testing each time and the remaining folds for training. The results are averaged to obtain a more robust estimate of model performance.
+Leave-One-Out Cross-Validation (LOOCV):
+
+Similar to K-Fold Cross-Validation, but with K equal to the number of data points. This means that each data point is used as a test sample exactly once. LOOCV provides a rigorous evaluation but can be computationally expensive for large datasets.
+Stratified Sampling:
+
+Used when dealing with imbalanced datasets, where some classes have significantly fewer samples than others. Stratified sampling ensures that each class is represented proportionally in both the training and testing sets.
+Bootstrapping:
+
+A resampling technique in which multiple random samples (with replacement) are drawn from the dataset to create multiple training and testing sets. Model performance is evaluated on each bootstrap sample, and results are aggregated.
+Confusion Matrix:
+
+A table that summarizes the true positive, true negative, false positive, and false negative predictions made by a classification model. It is particularly useful for assessing the performance of binary classification models.
+Accuracy:
+
+The ratio of correctly predicted instances to the total number of instances in the dataset. While it's a common metric, it can be misleading for imbalanced datasets.
+Precision and Recall:
+
+Precision measures the proportion of true positive predictions among all positive predictions. Recall (or sensitivity) measures the proportion of true positives among all actual positives. These metrics are useful for evaluating classification models, especially when dealing with class imbalance.
+F1-Score:
+
+The harmonic mean of precision and recall, providing a single metric that balances both precision and recall. It is especially useful when there is an uneven class distribution.
+ROC Curve and AUC:
+
+Receiver Operating Characteristic (ROC) curve is a graphical representation of a model's performance across different thresholds. The Area Under the ROC Curve (AUC) quantifies the overall performance of a binary classification model, with higher AUC indicating better performance.
+Mean Absolute Error (MAE) and Root Mean Squared Error (RMSE):
+
+These are common metrics for evaluating regression models. MAE measures the average absolute difference between predicted and actual values, while RMSE additionally penalizes large errors.
+R-squared (R2):
+
+A metric for regression models that measures the proportion of variance in the dependent variable that is explained by the independent variables. R2 ranges from 0 to 1, with higher values indicating a better fit.
+Log-Loss:
+
+A metric commonly used for evaluating the performance of probabilistic classification models. It quantifies how well the predicted probabilities match the actual class labels.
+Mean Squared Logarithmic Error (MSLE):
+
+A variant of RMSE that works well when dealing with regression problems with skewed target variables.
+Custom Evaluation Metrics:
+
+Depending on the problem and the business objectives, you may need to define custom evaluation metrics that better capture the specific performance criteria for your application.
+Choosing the appropriate evaluation technique and metrics depends on the nature of your data, the type of problem you are solving, and the goals of your machine learning project. It's important to select the most relevant techniques and metrics to accurately assess your model's performance.

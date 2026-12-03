@@ -1,0 +1,14 @@
+Explanation-Based learning is a technique by which an intelligent system can learn by observing examples.
+EBL is based on the hupotheis that an intelligent system can learn a general concept after observing only a single example.
+
+eg. imagine a student who is learning to play the game of hearts by lookig over the shoulder of some teachers who is actually playing the games.
+
+a teacher chooses the eigth of hearts, according to rule another teacher must play one of his hearts, he can choose any from hearts, teacher choose to play seven of hearts and loose the games. Now, The student might explain the teacher's choice with following reasoning.
+1. Choosing lower card wil lead to loosing a game then higher.
+2. seven of hearts was choosen because it is the heart that is guranted to lose the game.
+3. playing a high card minimize the chances loosig.
+
+
+methods can be understood in terms of the two step procedure used by the student described above. 
+1. the first is to build an explnation of the function or behaviour of the input example.
+2. the second step is to analyzing the concept and the example in order to construct a generalized concept.

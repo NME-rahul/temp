@@ -1,0 +1,5 @@
+raw input
+	frequency
+	sementics
+	temporal information(refers to the aspect of time and the sequence of events in data)
+	
